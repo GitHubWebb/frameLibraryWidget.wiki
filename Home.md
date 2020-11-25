@@ -1,6 +1,5 @@
-Welcome to the frameLibraryWidget wiki!
+## 注:从2.0-开始支持AndroidX,暂时在master-al-open-androidx分支开发
 ## 引用方式
-## 注:从2.0-开始支持AndroidX
 >1.需要在根Build.gradle中配置jitpack依赖
 >>allprojects {
 		repositories {
